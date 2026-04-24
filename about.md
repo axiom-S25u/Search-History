@@ -1,0 +1,1 @@
+it adds a button to the left of the search bar so you can see your brainrot searches again
